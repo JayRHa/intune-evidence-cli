@@ -31,6 +31,17 @@ The CLI can resolve a managed device by ID, device name or user principal name, 
 
 ## Quickstart
 
+Try the [fictional device](examples/device.json) offline with `python -m unittest discover -s tests` after installing the CLI. This excerpt is checked against the normalizer at 10:00 UTC on 15 March 2026. A compliant device can still have an old sync timestamp.
+
+```json
+{
+  "device_name": "LAPTOP-DEMO",
+  "compliance_state": "compliant",
+  "last_sync_age_days": 14,
+  "stale_sync": true
+}
+```
+
 ```bash
 git clone https://github.com/JayRHa/intune-evidence-cli.git
 cd intune-evidence-cli
